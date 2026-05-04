@@ -28,29 +28,30 @@ const FAQ = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="section" style={{ background: 'var(--color-bg-base)' }}>
+    <section className="section" style={{ background: 'var(--bg-white)' }}>
       <div className="container" style={{ maxWidth: '800px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+        <div className="reveal" style={{ textAlign: 'center', marginBottom: '4rem' }}>
+          <div className="section-badge">❓ FAQ</div>
           <h2 style={{ fontSize: 'clamp(2rem, 3vw, 2.5rem)', marginBottom: '1rem' }}>Perguntas Frequentes</h2>
-          <p style={{ color: 'var(--color-text-muted)' }}>Ainda tem dúvidas? Nós ajudamos.</p>
+          <p style={{ color: 'var(--text-muted)' }}>Tire suas dúvidas antes de começar.</p>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           {faqs.map((faq, idx) => (
             <div 
               key={idx} 
-              className="glass-panel" 
-              style={{ padding: '1.5rem', cursor: 'pointer', transition: 'all 0.3s' }}
+              className="glass-panel reveal" 
+              style={{ padding: '1.5rem', cursor: 'pointer', transition: 'all 0.3s', transitionDelay: `${idx * 0.08}s` }}
               onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <h3 style={{ fontSize: '1.1rem', fontWeight: openIndex === idx ? '600' : '500', margin: 0, color: openIndex === idx ? 'var(--color-accent)' : 'var(--color-text-main)' }}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: openIndex === idx ? '600' : '500', margin: 0, color: openIndex === idx ? 'var(--accent)' : 'var(--text-dark)' }}>
                   {faq.question}
                 </h3>
                 <ChevronDown 
                   size={20} 
                   style={{ 
-                    color: openIndex === idx ? 'var(--color-accent)' : 'var(--color-text-muted)',
+                    color: openIndex === idx ? 'var(--accent)' : 'var(--text-muted)',
                     transform: openIndex === idx ? 'rotate(180deg)' : 'rotate(0)',
                     transition: 'transform 0.3s'
                   }} 
@@ -59,10 +60,10 @@ const FAQ = () => {
               <div style={{ 
                 maxHeight: openIndex === idx ? '200px' : '0', 
                 overflow: 'hidden', 
-                transition: 'max-height 0.3s ease-in-out',
+                transition: 'max-height 0.3s ease-in-out, opacity 0.3s',
                 opacity: openIndex === idx ? 1 : 0
               }}>
-                <p style={{ paddingTop: '1rem', color: 'var(--color-text-muted)', fontSize: '0.95rem', lineHeight: 1.6 }}>
+                <p style={{ paddingTop: '1rem', color: 'var(--text-body)', fontSize: '0.95rem', lineHeight: 1.6 }}>
                   {faq.answer}
                 </p>
               </div>

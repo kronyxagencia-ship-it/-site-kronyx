@@ -5,24 +5,24 @@ const FeatureAgendamentos = () => {
     <section className="section">
       <div className="container">
         <div className="feature-row">
-          <div className="feature-row__content">
+          <div className="feature-row__content reveal">
             <div className="feature-row__badge">
               <Calendar size={14} /> Agendamento Automático
             </div>
             <h2 className="feature-row__title">
-              Agendamentos Automáticos pela <span style={{ color: 'var(--primary)' }}>IA</span>
+              Agenda Lotada no <span style={{ color: 'var(--accent)' }}>Piloto Automático</span>
             </h2>
             <p className="feature-row__desc">
-              O agente consulta horários disponíveis, agenda automaticamente e envia lembretes de confirmação — eliminando faltas e otimizando a agenda dos seus clientes.
+              O agente consulta horários disponíveis, agenda automaticamente e envia lembretes de confirmação — eliminando faltas e otimizando a agenda dos seus clientes. Mais consultas, menos no-shows.
             </p>
             <div className="feature-row__list">
               <div className="feature-row__list-item">
                 <CheckCircle2 size={18} />
-                <span>Agendamento direto pelo WhatsApp</span>
+                <span>Agendamento direto pelo WhatsApp, sem atrito</span>
               </div>
               <div className="feature-row__list-item">
                 <CheckCircle2 size={18} />
-                <span>Lembretes automáticos de confirmação</span>
+                <span>Lembretes automáticos que reduzem faltas em até 80%</span>
               </div>
               <div className="feature-row__list-item">
                 <CheckCircle2 size={18} />
@@ -30,13 +30,8 @@ const FeatureAgendamentos = () => {
               </div>
             </div>
           </div>
-
-          <div className="feature-row__image">
-            <img 
-              src="/agendamento.png" 
-              alt="Agendamento Automático Kronyx" 
-              className="feature-row__mockup-img" 
-            />
+          <div className="feature-row__image reveal" style={{ transitionDelay: '0.2s' }}>
+            <img src="/agendamento.png" alt="Agendamento Automático Kronyx" className="feature-row__mockup-img" />
           </div>
         </div>
       </div>

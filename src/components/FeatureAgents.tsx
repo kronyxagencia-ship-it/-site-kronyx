@@ -2,18 +2,18 @@ import { Bot, CheckCircle2 } from 'lucide-react';
 
 const FeatureAgents = () => {
   return (
-    <section className="section">
+    <section className="section" id="agentes">
       <div className="container">
         <div className="feature-row">
-          <div className="feature-row__content">
+          <div className="feature-row__content reveal">
             <div className="feature-row__badge">
               <Bot size={14} /> Agentes de IA
             </div>
             <h2 className="feature-row__title">
-              Crie Agentes Inteligentes Apenas com <span style={{ color: 'var(--primary)' }}>Prompts</span>
+              Crie Agentes Inteligentes Apenas com <span style={{ color: 'var(--accent)' }}>Prompts</span>
             </h2>
             <p className="feature-row__desc">
-              Esqueça fluxos intermináveis do n8n. Descreva em texto o comportamento do agente, e a IA do Kronyx monta toda a lógica de atendimento nos bastidores — pronto para atender no WhatsApp em minutos.
+              Esqueça fluxos intermináveis do n8n. Descreva em texto o comportamento do agente, e a IA do Kronyx monta toda a lógica de atendimento — pronto para vender no WhatsApp em minutos.
             </p>
             <div className="feature-row__list">
               <div className="feature-row__list-item">
@@ -30,8 +30,7 @@ const FeatureAgents = () => {
               </div>
             </div>
           </div>
-
-          <div className="feature-row__image">
+          <div className="feature-row__image reveal" style={{ transitionDelay: '0.2s' }}>
             <img src="/gerador-agente.png" alt="Gerador de Agente com IA" className="feature-row__mockup-img" />
           </div>
         </div>
