@@ -1,6 +1,13 @@
 import { Check } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const Pricing = () => {
+  const navigate = useNavigate();
+
+  const handleSubscribe = (url: string) => {
+    window.location.href = url;
+  };
+
   return (
     <section id="planos" className="tech-grid-bg" style={{ background: 'var(--bg-lighter)', padding: '6rem 0' }}>
       <div className="container">
@@ -70,6 +77,7 @@ const Pricing = () => {
                 </li>
               </ul>
               <button 
+                onClick={() => handleSubscribe('https://www.asaas.com/c/zpri7gcgd44gz5ea')}
                 className="pricing-btn-starter"
                 style={{ 
                   width: '100%', 
@@ -139,6 +147,7 @@ const Pricing = () => {
                 </li>
               </ul>
               <button 
+                onClick={() => handleSubscribe('https://www.asaas.com/c/gwuw7bgxmf4fciit')}
                 className="pricing-btn-pro"
                 style={{ 
                   width: '100%', 
@@ -209,6 +218,7 @@ const Pricing = () => {
                 </li>
               </ul>
               <button 
+                onClick={() => handleSubscribe('https://www.asaas.com/c/wy7pd522h06cmla8')}
                 className="pricing-btn-business"
                 style={{ 
                   width: '100%', 
@@ -278,6 +288,7 @@ const Pricing = () => {
                 </li>
               </ul>
               <button 
+                onClick={() => handleSubscribe('https://www.asaas.com/c/hony7ei7173xce8f')}
                 className="pricing-btn-agency"
                 style={{ 
                   width: '100%', 
