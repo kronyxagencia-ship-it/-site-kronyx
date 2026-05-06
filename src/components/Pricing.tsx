@@ -1,8 +1,6 @@
 import { Check } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
 
 const Pricing = () => {
-  const navigate = useNavigate();
 
   const handleSubscribe = (url: string) => {
     window.location.href = url;
