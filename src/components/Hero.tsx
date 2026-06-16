@@ -48,7 +48,7 @@ const Hero = () => {
         {/* CTA Buttons */}
         <div className="hero__actions animate-in animate-delay-3">
           <a href="#planos" className="btn btn--primary btn--lg hero__cta-primary">
-            Começar Grátis <ArrowRight size={20} />
+            Solicitar análise gratuita <ArrowRight size={20} />
           </a>
           <a href="#funcionalidades" className="btn btn--outline btn--lg">
             Ver como funciona

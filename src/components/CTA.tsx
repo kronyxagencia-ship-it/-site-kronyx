@@ -10,14 +10,13 @@ const CTA = () => {
         </div>
         <h2>Pare de Perder Clientes. <br />Comece a Lucrar com IA Hoje.</h2>
         <p>
-          Junte-se a centenas de empreendedores que já faturam vendendo automação
-          para negócios locais. Com 1 cliente você já paga a ferramenta.
+          Entre para a nova geração de empresas que usam agentes de IA para automatizar atendimento, qualificar leads e aumentar vendas sem aumentar equipe, gerando eficiência para o seu negócio.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1rem' }}>
           <a href="#planos" className="btn btn--white btn--lg">
-            Assinar Agora <ArrowRight size={20} />
+            Solicitar análise gratuita <ArrowRight size={20} />
           </a>
-          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" className="btn btn--lg" style={{ background: 'rgba(255,255,255,0.15)', color: 'white', border: '2px solid rgba(255,255,255,0.3)', backdropFilter: 'blur(8px)' }}>
+          <a href="https://wa.me/5527998684370?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20plataforma%20Kronyx%20e%20solicitar%20um%20or%C3%A7amento%20personalizado." target="_blank" rel="noopener noreferrer" className="btn btn--lg" style={{ background: 'rgba(255,255,255,0.15)', color: 'white', border: '2px solid rgba(255,255,255,0.3)', backdropFilter: 'blur(8px)' }}>
             Falar com Consultor
           </a>
         </div>

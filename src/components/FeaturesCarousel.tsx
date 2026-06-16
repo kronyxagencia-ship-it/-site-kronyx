@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
-import { Bot, Search, BarChart3, MessageCircle, Calendar, Megaphone, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Bot, Search, BarChart3, MessageCircle, Calendar, Megaphone, ChevronLeft, ChevronRight, ShoppingBag } from 'lucide-react';
 
 const features = [
   {
@@ -100,6 +100,23 @@ const features = [
       'Segmentação por tags, status e comportamento',
       'Templates pré-prontos para cada nicho de mercado',
       'Métricas de abertura, resposta e conversão em tempo real',
+    ],
+    color: '#0072C6',
+    glow: 'rgba(0, 114, 198, 0.35)',
+  },
+  {
+    badge: 'Catálogo Inteligente',
+    icon: <ShoppingBag size={20} />,
+    title: 'Catálogo de Produtos com Envio Automático de Imagens',
+    accentWord: 'Imagens',
+    image: '/catalogo.jpeg',
+    imageAlt: 'Catálogo Inteligente Kronyx',
+    description:
+      'Cadastre seus produtos com valor, descrição e fotos. A IA identifica qual produto o cliente deseja e envia as imagens automaticamente no WhatsApp durante a conversa.',
+    bullets: [
+      'Cadastro detalhado de produtos com múltiplas fotos',
+      'IA envia imagens no momento certo da negociação',
+      'Aumento imediato na conversão de produtos físicos',
     ],
     color: '#0072C6',
     glow: 'rgba(0, 114, 198, 0.35)',
@@ -265,12 +282,23 @@ const FeaturesCarousel = () => {
                 className="fc-slide__image-glow"
                 style={{ background: `radial-gradient(ellipse at center, ${feature.glow} 0%, transparent 70%)` }}
               />
-              <div className="fc-slide__image-frame">
+              <div className="fc-slide__image-frame" style={{ background: `linear-gradient(135deg, rgba(12,21,33,0.9) 0%, rgba(22,32,50,0.8) 100%)` }}>
                 <img
                   src={feature.image}
                   alt={feature.imageAlt}
                   className="fc-slide__image"
                   draggable={false}
+                  onError={(e) => {
+                    const target = e.currentTarget;
+                    target.style.display = 'none';
+                    const parent = target.parentElement;
+                    if (parent && !parent.querySelector('.fc-img-fallback')) {
+                      const fallback = document.createElement('div');
+                      fallback.className = 'fc-img-fallback';
+                      fallback.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:1rem;padding:2rem;text-align:center;"><div style="width:64px;height:64px;border-radius:50%;background:${feature.glow};display:flex;align-items:center;justify-content:center;font-size:2rem;">🖼️</div><p style="color:#64748b;font-size:0.875rem;">Preview em breve</p></div>`;
+                      parent.appendChild(fallback);
+                    }
+                  }}
                 />
               </div>
             </div>

@@ -3,10 +3,11 @@ import Header from '../components/Header';
 import Hero from '../components/Hero';
 import FeaturesGrid from '../components/FeaturesGrid';
 import FeaturesCarousel from '../components/FeaturesCarousel';
+import NicheUseCases from '../components/NicheUseCases';
 import Pricing from '../components/Pricing';
-import CTA from '../components/CTA';
 import FAQ from '../components/FAQ';
 import Footer from '../components/Footer';
+import WhatsAppButton from '../components/WhatsAppButton';
 
 function Home() {
   useEffect(() => {
@@ -33,11 +34,12 @@ function Home() {
         <Hero />
         <FeaturesGrid />
         <FeaturesCarousel />
-        <CTA />
+        <NicheUseCases />
         <Pricing />
         <FAQ />
       </main>
       <Footer />
+      <WhatsAppButton />
     </>
   );
 }

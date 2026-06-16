@@ -40,7 +40,7 @@ const Header = () => {
             {/* CTA Desktop */}
             <div className="header__actions">
               <a href="#" className="btn btn--ghost">Entrar</a>
-              <a href="#planos" className="btn btn--primary">Assinar Agora</a>
+              <a href="#planos" className="btn btn--primary">Solicitar análise</a>
             </div>
 
             {/* Mobile hamburger */}
@@ -63,7 +63,7 @@ const Header = () => {
           <a href="#crm" onClick={() => setMobileOpen(false)}>CRM</a>
           <a href="#planos" onClick={() => setMobileOpen(false)}>Planos</a>
           <div style={{ marginTop: '2rem' }}>
-            <a href="#planos" className="btn btn--primary btn--lg" style={{ width: '100%' }} onClick={() => setMobileOpen(false)}>Assinar Agora</a>
+            <a href="#planos" className="btn btn--primary btn--lg" style={{ width: '100%' }} onClick={() => setMobileOpen(false)}>Solicitar análise gratuita</a>
           </div>
         </div>
       )}
