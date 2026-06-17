@@ -179,7 +179,7 @@ const ROICalculator = () => {
               <p style={{ fontWeight: 700, color: 'var(--text-dark)', marginBottom: '1.5rem', fontSize: '1rem' }}>
                 📊 Comparativo Mensal
               </p>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+              <div className="roi-results-grid" style={{ display: 'grid', gap: '1rem' }}>
                 {/* Sem Kronyx */}
                 <div style={{
                   background: 'rgba(239,68,68,0.05)',
@@ -235,7 +235,7 @@ const ROICalculator = () => {
             </div>
 
             {/* Métricas de resultado */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+            <div className="roi-results-grid" style={{ display: 'grid', gap: '1rem' }}>
               <div style={{
                 background: 'linear-gradient(135deg, rgba(0,114,198,0.12) 0%, rgba(0,179,172,0.08) 100%)',
                 border: '1px solid rgba(0,114,198,0.2)',
@@ -353,8 +353,14 @@ const ROICalculator = () => {
           cursor: pointer;
           box-shadow: 0 2px 8px rgba(0,0,0,0.3);
         }
+        .roi-results-grid {
+          grid-template-columns: 1fr;
+        }
         @media (min-width: 768px) {
           .roi-grid {
+            grid-template-columns: 1fr 1fr !important;
+          }
+          .roi-results-grid {
             grid-template-columns: 1fr 1fr !important;
           }
         }

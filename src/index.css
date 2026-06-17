@@ -1681,3 +1681,41 @@ h4 { font-size: 1.125rem; }
 ::-webkit-scrollbar-track { background: var(--bg-light); }
 ::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+/* ===== MOBILE OVERRIDES ===== */
+@media (max-width: 768px) {
+  /* Typography */
+  h1 { font-size: clamp(1.75rem, 8vw, 2.25rem); }
+  h2 { font-size: clamp(1.5rem, 7vw, 1.875rem); }
+  
+  /* Sections & Layout */
+  .section { padding: 3rem 0; }
+  .feature-row { padding: 2.5rem 0; gap: 2rem; }
+  
+  /* Hero */
+  .hero { padding-top: 5.5rem; padding-bottom: 3.5rem; }
+  .hero__headline { 
+    font-size: clamp(1.8rem, 8vw, 2.25rem); 
+    line-height: 1.25;
+    margin-bottom: 1rem; 
+  }
+  .hero__subtitle { font-size: 0.95rem; margin-bottom: 1.5rem; }
+  .hero__live-badge {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+  .hero__trust-item {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+  }
+  .hero__hide-mobile {
+    display: none !important;
+  }
+  
+  /* Header */
+  .header__logo img { height: 32px !important; }
+  
+  /* Buttons */
+  .btn { width: 100%; justify-content: center; padding: 0.875rem 1rem; }
+  .btn--ghost { width: auto; }
+}

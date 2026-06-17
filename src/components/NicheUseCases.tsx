@@ -195,11 +195,11 @@ const NicheUseCases = () => {
           {/* Card de conteúdo */}
           <div
             key={niche.id}
+            className="niche-card-content"
             style={{
               background: 'var(--bg-light)',
               borderRadius: '20px',
               border: `1px solid ${niche.color}30`,
-              padding: '2.5rem',
               boxShadow: `0 0 40px ${niche.glow}`,
               animation: 'nicheIn 0.4s ease',
               maxWidth: '900px',
@@ -209,7 +209,7 @@ const NicheUseCases = () => {
           >
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', alignItems: 'flex-start' }}>
               {/* Conteúdo esquerdo */}
-              <div style={{ flex: '1', minWidth: '260px' }}>
+              <div style={{ flex: '1', minWidth: 'min(100%, 260px)' }}>
                 {/* Tags de sub-nicho */}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginBottom: '1.5rem' }}>
                   {niche.tags.map((tag) => (
@@ -268,7 +268,7 @@ const NicheUseCases = () => {
               </div>
 
               {/* Lista de bullets */}
-              <div style={{ flex: '1', minWidth: '220px' }}>
+              <div style={{ flex: '1', minWidth: 'min(100%, 220px)' }}>
                 <p style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '1rem' }}>
                   O que a IA faz por você:
                 </p>
@@ -307,6 +307,14 @@ const NicheUseCases = () => {
         @keyframes nicheIn {
           from { opacity: 0; transform: translateY(12px); }
           to { opacity: 1; transform: translateY(0); }
+        }
+        .niche-card-content {
+          padding: 1.5rem;
+        }
+        @media (min-width: 768px) {
+          .niche-card-content {
+            padding: 2.5rem;
+          }
         }
         @media (min-width: 1024px) {
           .niche-grid { grid-template-columns: 1fr !important; }

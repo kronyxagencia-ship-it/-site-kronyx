@@ -16,12 +16,11 @@ const Hero = () => {
 
       <div className="container">
 
-        {/* Live badge */}
         <div className="hero__live-badge animate-in animate-delay-1">
           <span className="hero__live-dot" />
           <span>+1.500 agentes ativos agora</span>
-          <span className="hero__live-sep">·</span>
-          <span>IA para todo tipo de negócio</span>
+          <span className="hero__live-sep hero__hide-mobile">·</span>
+          <span className="hero__hide-mobile">IA para todo tipo de negócio</span>
         </div>
 
         {/* Headline */}

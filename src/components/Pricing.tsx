@@ -20,11 +20,10 @@ const Pricing = () => {
 
         <div style={{ maxWidth: '1000px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '3rem' }}>
           
-          <div style={{ 
+          <div className="pricing-cta-card" style={{ 
             background: 'linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.9) 100%)',
             border: '1px solid rgba(0, 194, 168, 0.2)',
             borderRadius: '16px',
-            padding: '3.5rem 2rem',
             textAlign: 'center',
             boxShadow: '0 10px 40px rgba(0,0,0,0.4)',
             position: 'relative',
@@ -89,6 +88,14 @@ const Pricing = () => {
         }
         .whatsapp-cta-btn:active {
           transform: translateY(0);
+        }
+        .pricing-cta-card {
+          padding: 2rem 1.5rem;
+        }
+        @media (min-width: 768px) {
+          .pricing-cta-card {
+            padding: 3.5rem 2rem;
+          }
         }
       `}</style>
     </section>
