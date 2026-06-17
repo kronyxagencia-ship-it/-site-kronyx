@@ -13,7 +13,7 @@ const Pricing = () => {
         
         <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
           <div className="section-badge">✨ Solicite um Orçamento</div>
-          <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', color: 'var(--text-dark)', lineHeight: 1.2, maxWidth: '850px', margin: '0 auto 1.5rem' }}>
+          <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', color: 'var(--text-dark)', lineHeight: 1.2, maxWidth: '850px', margin: '0 auto' }}>
             Uma plataforma completa para o atendimento do <span style={{ color: 'var(--accent)' }}>seu negócio.</span>
           </h2>
         </div>
@@ -74,7 +74,7 @@ const Pricing = () => {
               </button>
 
               <p style={{ color: '#94a3b8', fontSize: '1rem', marginTop: '0.5rem', fontWeight: 400 }}>
-                Fale com um especialista e entenda qual plano faz sentido para sua operação.
+                Fale com um especialista e descubra a melhor solução para sua operação.
               </p>
             </div>
           </div>
